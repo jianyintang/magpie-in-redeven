@@ -3,7 +3,7 @@
   "schema_version": 4,
   "template_id": "magpie",
   "service_family_id": "magpie",
-  "revision": 11,
+  "revision": 12,
   "default_locale": "en-US",
   "locales": [
     "en-US",
@@ -14,14 +14,14 @@
   "deployment": "container",
   "container_mode": "single",
   "default_access_mode": "unified_proxy",
-  "recommended_version": "0.1.5558",
+  "recommended_version": "0.1.5603",
   "supported_platforms": [
     "linux-amd64",
     "linux-arm64"
   ],
   "platform_artifacts": {
-    "linux-amd64": "ghcr.io/yetone/magpie:0.1.5558@sha256:ce2a4bf85137b1370c3730f593e238e74a647cddb42a4d540a664e4da2576119",
-    "linux-arm64": "ghcr.io/yetone/magpie:0.1.5558@sha256:c558fe91a0f1ac3b567a1013d817409b8c13a3ccdf924136c5c4566373d9251f"
+    "linux-amd64": "ghcr.io/yetone/magpie:0.1.5603@sha256:45f16f714be09f84ff27e3c284bfbfc0654e4555234ae9a8fe5ed627e78d84cc",
+    "linux-arm64": "ghcr.io/yetone/magpie:0.1.5603@sha256:ee0eb423fed912855ceb0fd802b83c69f917ee1c04d0f5c3142f419f328f79fd"
   },
   "notices": [
     {
